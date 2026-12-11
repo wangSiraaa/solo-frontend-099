@@ -1,0 +1,14 @@
+{
+  "name": "strata-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "单机版岩层剖面阅览器与标本外借服务：运行期现算切片、按需取片渲染、世界坐标注记、严格可逆撤回",
+  "scripts": {
+    "start": "node scripts/start.js",
+    "test": "NODE_OPTIONS=--expose-gc node --test tests/"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}
